@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Currículum Vitae</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f1724;--card:#071024;--muted:#9fb0c8;--accent:#00d4ff;--accent-2:#7c3aed;--glass:rgba(255,255,255,0.04);--radius:14px}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#e6f0fb;background:linear-gradient(180deg,#071021 0%, #08122a 60%);padding:36px;display:flex;align-items:flex-start;justify-content:center}
+
+    .container{width:100%;max-width:1100px}
+    .cv{display:grid;grid-template-columns:320px 1fr;gap:28px;background:linear-gradient(180deg,var(--card), #04202e);padding:28px;border-radius:16px;box-shadow:0 20px 60px rgba(2,6,23,0.7)}
+
+    /* SIDEBAR */
+    .side{padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px}
+    .avatar{width:100%;height:200px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#021018;font-weight:800;font-size:20px}
+    .name{color:var(--accent);font-size:16px;font-weight:300}
+    .role{color:var(--accent);font-weight:600;margin-bottom:10px}
+    .contact{color:var(--accent);font-size:16px;line-height:1.5}
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:13px;margin:6px 6px 0 0}
+
+    /* MAIN */
+    .main{padding:18px;background:transparent;border-radius:12px}
+    h2.section-title{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:18px}
+    .line{height:1px;background:linear-gradient(90deg,transparent,#1b2f44,transparent);margin:10px 0 20px}
+
+    /* EXPERIENCE */
+    .job{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));margin-bottom:12px;box-shadow:inset 0 -1px 0 rgba(255,255,255,0.02)}
+    .job h3{margin:0;font-size:16px}
+    .job .meta{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-top:6px}
+    .job p{margin:10px 0 0;color:#dceefc;font-size:14px}
+
+    /* TIMELINE style for projects */
+    .timeline{position:relative;padding-left:18px}
+    .timeline::before{content:'';position:absolute;left:6px;top:0;width:2px;height:100%;background:linear-gradient(180deg,var(--accent),var(--accent-2));opacity:0.18;border-radius:2px}
+    .tl-item{position:relative;padding:10px 0 10px 18px}
+    .dot{position:absolute;left:-4px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+
+    /* SKILLS & BARS */
+    .skill-list{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{padding:6px 10px;border-radius:8px;background:rgba(255,255,255,0.03);font-size:13px}
+    .idioma{/*padding:6px border-radius:8px;background:rgba(255,255,255,0.03);*/font-size:12px}
+    .bar{height:8px;background:rgba(255,255,255,0.04);border-radius:999px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:999px}
+
+    /* FOOTER */
+    .cta{display:flex;gap:10px;margin-top:16px}
+    .btn{padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#021018}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:960px){.cv{grid-template-columns:1fr;}.avatar{height:160px}.side{order:2}}
+
+    /* Print friendly */
+    @media print{
+      body{background:white;color:black}
+      .cv{box-shadow:none;background:white}
+      .btn, .edit-toggle {display:none}
+    }
+
+    /* small helpers */
+    .placeholder{color:var(--muted);font-style:italic}
+    .list{color:var(--muted);font-style:italic}
+    .edit-area{display:none}
+    .editable{outline:2px dashed transparent;padding:6px;border-radius:6px}
+    .editable:focus{outline-color:rgba(0,212,255,0.12)}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="cv" id="cv">
+
+      <!-- SIDEBAR -->
+      <aside class="side">
+        <img src="C:\Users\franc\Downloads\Curriculum\Imagen de WhatsApp 2025-12-08 a las 00.01.19_4a507139.png" width="80%">
+        <h2 style="margin:0 0 8px">Datos Personales</h2>
+        <!--<div class="name" id="name">Nieto Viveros Francisso Javier</div>-->
+
+        <div style="margin-top:12px">
+          <div class="name" id="name">Francisco Javier Nieto Viveros</div>
+          <div class="contact">francisconieto2025@gmail.com</span></div>
+          <div class="contact">+52 5635500140</span></div>
+          <div class="contact">Ciudad de México, México</span></div>
+        </div>
+
+        <div class="line"></div>
+
+        <div>
+          <h2 style="margin:0 0 8px">Habilidades Duras</h2>
+          <div class="skill-list" id="skills">
+            <span class="skill">Interpretación de planos y diagramas eléctricos/electrónicos</span>
+            <span class="skill">Manejo de los softwares SolidWorks y Autocad</span>
+            <span class="skill">Manejo de la paqueteria de Office</span>
+            <span class="skill">Simulación y trayectorias de robots manipuladores</span>
+            <span class="skill">Conocimientos en el area de neumática</span>
+          </div>
+        </div>
+
+        <div class="line"></div>
+
+        <div>
+          <h2 style="margin:0 0 8px">Habilidades Blandas</h2>
+          <div class="skill-list" id="skills">
+            <span class="skill">Comunicación</span>
+            <span class="skill">Trabajo en quipo</span>
+            <span class="skill">Liderazgo</span>
+            <span class="skill">Adaptabilidad y flexibilidad</span>
+            <span class="skill">Responsabilidad y compromiso</span>
+          </div>
+        </div>
+
+        <div class="line"></div>
+
+        <section>
+          <h2 class="section-title">Idiomas</h2>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+            <div>
+              <div class="muted" style="font-size:13px">Español</div>
+              <div class="bar" style="margin-top:8px"><i style="width:100%"></i></div>
+              <span class="idioma">Nativo</span>
+            </div>
+            <div>
+              <div class="muted" style="font-size:13px">Inglés</div>
+              <div class="bar" style="margin-top:8px"><i style="width:70%"></i></div>
+              <span class="idioma">Intermedio - Avanzado</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="line"></div>
+
+      </aside>
+
+      <!-- MAIN -->
+      <main class="main">
+
+        <section>
+          <h2 class="section-title">Objetivo personal</h2>
+
+          <!-- Job template: copia/pega para añadir más -->
+          <div class="job">
+            <p class="placeholder">Estudiante de la carrera de Ingeniería en Robótica Industrial, con interés en aplicar conocimientos científicos y técnicos para el diseño, implementación y mantenimiento de sistemas automatizados.
+              Busco integrarme a un entorno industrial donde pueda participar en la mejora de procesos, desarrollar nuevas tecnologías y contribuir al crecimiento tecnológico con un enfoque sustentable, ético y orientado a la innovación.</p>
+          </div>
+
+        </section>
+
+        <div class="line"></div>
+
+        <section>
+          <h2 class="section-title">Servicio social</h2>
+
+          <!-- Job template: copia/pega para añadir más -->
+          <div class="job">
+            <h3>Servicio Social — <span class="sub muted">CELEX UA</span></h3>
+            <div class="meta"><div class="muted"></div><div class="muted">Septiembre 2025 — Marzo 2026</div></div>
+            <p class="placeholder">Como auxiliar en gestión académica y administrativa, estoy a cargo de diversas actividades que apoyan directamente el funcionamiento académico del CELEX y la atención a la comunidad estudiantil. 
+              Entre mis responsabilidades se encuentran:
+              <ul>
+                <li class="list">Organización y actualización de listas, horarios y registros de alumnos inscritos en los diferentes niveles.</li>
+                <li class="list">Asistencia al personal administrativo en actividades de coordinación, seguimiento académico y logística interna.</li>
+                <li class="list">Verificación, control y clasificación de documentos académicos para asegurar la correcta administración interna.</li>
+              </ul>
+            </p>
+          </div>
+
+        </section>
+
+        <div class="line"></div>
+
+        <section>
+          <h2 class="section-title">Educación</h2>
+          <div class="job">
+            <h3>Técnico en Sistemas Automatizados - Cecyt 2 Miguel Bernard</h3>
+            <div class="meta"><div class="muted">Ciudad de México, México</div><div class="muted">2019 — 2022</div></div>
+            <p class="placeholder">Tesis: Elaboración de un dispensador de medicamentos para personas sordo-ciegas</p>
+          </div>
+        </section>
+
+        <div class="line"></div>
+
+        <section>
+          <h2 class="section-title">Cursos & Certificaciones</h2>
+          <div class="job">
+            <h3>Desarrollador Web Master — <span class="sub muted">CETEC</span></h3>
+            <div class="meta"><div class="muted">2019</div></div>
+            <p class="placeholder">Uso de programas básicos, desde la paqueteria de office, hasta programas de animación 2D y creación de páginas web.
+            </p>
+          </div>
+          <div class="job">
+            <h3>Certificación de inglés Nivel B1 — <span class="sub muted">CELEX</span></h3>
+            <div class="meta"><div class="muted">2025</div></div>
+          </div>
+        </section>
+
+        <div class="line"></div>
+
+        <!-- EDIT AREA -->
+        <div id="editArea" class="edit-area">
+          <!-- Nota: la edición rápida se maneja con inputs flotantes -->
+        </div>
+
+      </main>
+
+    </div>
+  </div>
+
+</body>
+</html>
